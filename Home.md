@@ -24,5 +24,23 @@ Actualmente la funcionalidad es la siguiente: / Currently the functionality is a
 
 * Si el campo de la tabla tiene una tabla de verificación o un dominio con valores de manera automática aparecerá una ayuda para búsqueda en el campo. Esto permitirá escoger uno de los valores que se muestran en la ventana. / If the table field has a check table or a domain with values automatically, a search help will appear in the field. This will allow you to choose one of the values shown in the window.
 
+* Permite añadir líneas nuevas. / Lets you add new lines.
+
+* Permite borrar líneas. / Lets you delete lines.
+
+* Al grabar si la tabla tiene configurado que pida orden de transporte para los datos aparecerá una ventana para escoger en que orden se quiere grabar. / When recording if the table is configured to request a transport order for the data, a window will appear to choose in which order you want to save.
+
+* Si la tabla tiene configurado que pida orden al grabar aparecerá un botón donde guardará en una orden de transporte, seleccionable mediante una ventana, las líneas seleccionadas. / If the table is configured to request an order when saving, a button will appear where the selected lines will be saved in a transfer order, selectable through a window.
+
+* Las filas que se modifican se resaltan para identificar para poderlos identificar. / The rows that are modified are highlighted to identify so that they can be identified.
+
+* Si se han modificados líneas es posible verificarlas en SAP antes de realizar cualquier acción. Aunque la verificación se realiza de manera automática al pulsar cualquier botón o modificar otra línea. / If lines have been modified, they can be verified in SAP before taking any action. Although the verification is carried out automatically when pressing any button or modifying another line.
+
 * Todas las exit que se implementen a nivel de tabla afectarán también en la versión Web. Además se han añadido las siguientes exits especificas: / All exits that are implemented at the table level will also affect the web version. In addition the following specific exits have been added
-  * Se puede ajustar los valores de la definición de la ayuda para búsqueda de un campo. Es posible cambiar los textos de cabecera o indicar que un campo no tiene ayuda para búsqueda. / You can adjust the values of the search aid definition for a field. You can change the header texts or indicate that a field has no search help.
+
+  * exit_ui5_change_f4_catalog --> Se puede ajustar los valores de la definición de la ayuda para búsqueda de un campo. Es posible cambiar los textos de cabecera o indicar que un campo no tiene ayuda para búsqueda. / You can adjust the values of the search aid definition for a field. You can change the header texts or indicate that a field has no search help.
+
+  * Permite rellenar los valores a seleccionar de una ayuda para búsqueda, tanto en los campos con tabla de verificación como en dominios con valores. Estos valores reemplazan a los que se iban a buscar según la configuración del campo. / It allows you to fill in the values to be selected from a search aid, both in the fields with a verification table and in domains with values. These values override those to be searched based on the field settings.
+
+  * exit_ui5_post_fill_f4_data --> Si los valores de la ayuda para búsqueda los ha buscado la aplicación es posible ajustar los valores a posteriori. / If the search aid values have been searched by the application, it is possible to adjust the values later.
+
