@@ -44,3 +44,6 @@ Actualmente la funcionalidad es la siguiente: / Currently the functionality is a
 
   * exit_ui5_post_fill_f4_data --> Si los valores de la ayuda para búsqueda los ha buscado la aplicación es posible ajustar los valores a posteriori. / If the search aid values have been searched by the application, it is possible to adjust the values later.
 
+# Funcionamiento
+
+El funcionamiento se explica en esta [página](https://github.com/irodrigob/zal30-ui5/wiki/Funcionamiento_Functioning) / Operation is explained on this [page](https://github.com/irodrigob/zal30-ui5/wiki/Funcionamiento_Functioning)
